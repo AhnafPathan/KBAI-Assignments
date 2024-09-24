@@ -29,7 +29,7 @@ class Heuristic:
         Returns:
             int: column with the best heuristic value
         """
-        utils: np.ndarray = np.full(board.width, np.NINF, dtype=float)
+        utils: np.ndarray = np.full(board.width, -np.inf, dtype=float)
 
         for i in range(board.width):
             if board.is_valid(i):
@@ -143,7 +143,7 @@ class SimpleHeuristic(Heuristic):
         elif winner < 0: # draw
             return 0.
         elif winner > 0: # player lost
-            return np.NINF
+            return -np.inf
         
         # not winning or losing, return highest number of claimed squares in a row      
         max_in_row: int = 0

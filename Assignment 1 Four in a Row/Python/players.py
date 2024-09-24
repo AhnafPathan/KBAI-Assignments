@@ -84,7 +84,7 @@ class MinMaxPlayer(PlayerController):
         # HINT: use the functions on the 'heuristic' object to produce evaluations for the different board states!
         
         # Example:
-        max_value: float = np.NINF # negative infinity
+        max_value: float = -np.inf # negative infinity
         max_move: int = 0
         for col in range(board.width):
             if board.is_valid(col):
