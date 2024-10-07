@@ -3,7 +3,7 @@ from players import PlayerController, HumanPlayer, MinMaxPlayer, AlphaBetaPlayer
 from board import Board
 from typing import List
 import numpy as np
-from numba import jit, int32
+from numba import jit
 
 
 def start_game(game_n: int, board: Board, players: List[PlayerController]) -> int:
